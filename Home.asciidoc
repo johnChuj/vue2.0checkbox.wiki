@@ -1,4 +1,10 @@
-
+<!--
+  *付款付款查询主界面
+  *文件描述
+  *Created on 2018/3/27 17:47
+  *Created by John
+  *
+  -->
 <style>
     /*.right_td{*/
             /*overflow-x: scroll;*/
@@ -15,7 +21,7 @@
 </style>
 <script type="text/javascript" src="/js/My97DatePicker/WdatePicker.js"></script>
 <div id="pay_query">
-    <div class="position"><img src="/img/rent/icon2.gif"/>您的当前位置：查询</div>
+    <div class="position"><img src="/img/rent/icon2.gif"/>您的当前位置：付款查询</div>
     <div class="right_main">
         <div id="flashMessage" style="border:0px solid #FACC4E; margin:0 auto; width:100%; text-align:center; color:red;"><?php echo $session->flash();?></div>
         <div class="searchcase">
